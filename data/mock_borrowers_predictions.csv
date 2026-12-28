@@ -1,0 +1,4 @@
+profile,credit_score,debt_to_income_ratio,num_previous_late_payments,employment_status,pred_default_90d,default_prob_pct
+Low Risk,785,0.14,0,employed,0,0.19
+Borderline,615,0.42,2,self-employed,1,57.97
+High Risk,505,0.62,4,unemployed,1,99.14
